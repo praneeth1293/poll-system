@@ -1,0 +1,5 @@
+{
+  "name": "Real-Time Live Poll Platform",
+  "description": "A secure polling platform with IP-based voting restrictions, real-time result updates, and admin moderation capabilities.",
+  "requestFramePermissions": []
+}
